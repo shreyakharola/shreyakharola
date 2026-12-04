@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @shreyakharola
-- 👀 I’m interested in front-end an back-end
+- 👀 I’m interested in Fullstack
 - 📫 How to reach me through my gmail- kharolashreya@gmail.com
 
 <!---
